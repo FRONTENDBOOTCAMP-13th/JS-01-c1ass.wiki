@@ -62,7 +62,19 @@
 
 ![image](https://github.com/user-attachments/assets/888cee27-333c-40da-9750-391901594509)
 
+## 🧹 코드 스타일 & 컨벤션
+- **프리티어**: 익스텐션 설치 후 기본 설정 사용
+- **커밋 메시지 컨벤션**:
+    - UI 4팀 참고
+    - 한글 사용, 명사형 마무리 예: `로그인 기능`, `에러 해결`
+- **브랜치/이슈 규칙**:
+    - 이슈 1개당 브랜치 1개
+    - 브랜치명 예시: `feature/login`
+- **파일명**: 월요일 회의에서 결정
 
+# 링크
+[Figma](https://www.figma.com/design/0eOjUl0RQVHyLiZx2asam8/c1ass?node-id=23-2&p=f&t=6cZCXCmmfRAB5iLO-0)  
+[Deploy](https://c1ass.netlify.app/)
 
 
 
