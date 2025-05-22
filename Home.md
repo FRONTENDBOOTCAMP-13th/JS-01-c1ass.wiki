@@ -115,6 +115,25 @@
     - 브랜치명 예시: `feature/login`
 - **파일명**: 월요일 회의에서 결정
 
+| 이모지 | 타입               | 설명                   | 예시                                              |
+| --- | ---------------- | -------------------- | ----------------------------------------------- |
+| ✨   | `feat:`          | 새 기능 추가              | `:sparkles: feat: 카드 뽑기 기능 추가`                  |
+| 🐛  | `fix:`           | 버그 수정                | `:bug: fix: 카드 이미지 오류 수정`                       |
+| 📝  | `docs:`          | 문서 작성 및 수정           | `:memo: docs: README 업데이트`                      |
+| ♻️  | `refactor:`      | 리팩토링 (기능 변화 없음)      | `:recycle: refactor: 중복 코드 제거`                  |
+| 💄  | `style:`         | UI 스타일 수정 (마진, 여백 등) | `:lipstick: style: 버튼 여백 조정`                    |
+| 💄  | `design:`        | 디자인 요소 수정 (색, 폰트 등)  | `:lipstick: design: 카드 배경색 변경`                  |
+| 💡  | `comment:`       | 주석 추가 및 수정           | `:bulb: comment: 함수 설명 추가`                      |
+| 👁️ | `accessibility:` | 웹 접근성 개선 작업          | `:eye: accessibility: ARIA 속성 추가`               |
+| ✅   | `test:`          | 테스트 코드 추가 및 수정       | `:white_check_mark: test: 유닛 테스트 추가`            |
+| 🦁  | `chore:`         | 기타 작업 (설정 파일, 패키지 등) | `:lion: chore: 패키지 업데이트`                        |
+| ✏️  | `rename:`        | 파일명 또는 경로 변경         | `:pencil: rename: Card.ts → CardItem.ts`        |
+| 🔥  | `remove:`        | 파일 또는 코드 제거          | `:fire: remove: 불필요한 이미지 삭제`                    |
+| 🔀  | `merge:`         | 브랜치 병합               | `:twisted_rightwards_arrows: merge: dev → main` |
+| 🔧  | `build:`         | 빌드/배포 관련 설정 변경       | `:wrench: build: Vite 설정 추가`                    |
+| 🎉  | `init:`          | 초기 커밋                | `:tada: init: 프로젝트 초기 세팅`                       |
+| 🚀  | `deploy:`        | 배포 작업                | `:rocket: deploy: vercel 배포 설정`                 |
+
 # 🔗 결과 링크
 [🔗Figma](https://www.figma.com/design/0eOjUl0RQVHyLiZx2asam8/c1ass?node-id=23-2&p=f&t=6cZCXCmmfRAB5iLO-0)  
 [🔗Deploy](https://c1ass.netlify.app/)
