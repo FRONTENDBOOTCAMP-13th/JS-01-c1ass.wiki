@@ -9,11 +9,14 @@
 ## ✌️ 프로젝트 팀 소개
 | 최승균                                      | 김하영                                      | 남주성                                 | 강석현                                      |
 | ---------------------------------------- | ---------------------------------------- | ----------------------------------- | ---------------------------------------- |
+| FE                                       | .  ᶻ 𝗓 𐰁 .ᐟ
+/ᐠ > ˕ <マ
+                                       | FE                                  | FE                                       |
 | FE                                       | FE                                       | FE                                  | FE                                       |
 | [GitHub](https://github.com/seuchoi0531) | [GitHub](https://github.com/hayeonggim1) | [GitHub](https://github.com/namju1) | [GitHub](https://github.com/Kanghyeon00) |  
   
 
-
+## 
 
 # 💻  기술 스택 / 협업 툴
 
