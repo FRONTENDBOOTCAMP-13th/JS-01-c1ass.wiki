@@ -78,7 +78,6 @@
 | **디자인 협업**   | ![Figma](https://img.shields.io/badge/-Figma-F24E1E?style=flat\&logo=figma\&logoColor=white) ![Notion](https://img.shields.io/badge/-Notion-000000?style=flat\&logo=notion\&logoColor=white)                                                                                                                                                                                                                       |
 
 
-***
 
 ## 🧭 Scrum 운영 (소회의)
 - 매일 아침 10~15분
