@@ -1,5 +1,6 @@
 # Welcome to C1ASS's github ∗̥✩⁺˚
 ![image 1](https://github.com/user-attachments/assets/bf0ecd0d-87b8-4c9c-96c4-80d6d78d017b)
+
 [Figma](https://www.figma.com/design/0eOjUl0RQVHyLiZx2asam8/c1ass?node-id=23-2&p=f&t=6cZCXCmmfRAB5iLO-0)  
 [Deploy](https://c1ass.netlify.app/)
 ## ☝️ 프로젝트 주제
