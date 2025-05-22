@@ -59,6 +59,7 @@
 | 코드 리팩토링  | 18~20일         | 코드 리뷰 및 개선             |
 | 버그 잡기      | 20~22일         | QA 테스트                    |
 | 배포 테스트    | 12일, 21~22일   | Netlify를 이용한 배포 확인    |
+
 ![image](https://github.com/user-attachments/assets/888cee27-333c-40da-9750-391901594509)
 
 
