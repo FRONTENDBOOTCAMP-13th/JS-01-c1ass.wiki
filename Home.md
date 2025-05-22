@@ -34,8 +34,10 @@
 
 ![Group 140 (1)](https://github.com/user-attachments/assets/83acb1ac-29aa-4557-bddf-678d6ee7ec3b)
 
-## 🎲 프로젝트 구조
-`
+## 📁 프로젝트 구조
+
+```plaintext
+.
 |-- dist
 |   |-- asserts
 |   |-- assets
@@ -63,7 +65,7 @@
 |   `-- vite-env.d.ts
 |-- tsconfig.json
 `-- vite.config.js
-
+```
   
 
 ## 💻 기술 스택 / 협업 툴
