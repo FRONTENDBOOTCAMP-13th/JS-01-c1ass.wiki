@@ -12,7 +12,7 @@
 | FE                                       | FE                                       | FE                                  | FE                                       |
 | [GitHub](https://github.com/seuchoi0531) | [GitHub](https://github.com/hayeonggim1) | [GitHub](https://github.com/namju1) | [GitHub](https://github.com/Kanghyeon00) |
 
----
+
 
 # 💻  기술 스택 / 협업 툴
 
@@ -23,5 +23,3 @@
 | **형상 관리**    | ![Git](https://img.shields.io/badge/-Git-F05032?style=flat\&logo=git\&logoColor=white) ![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat\&logo=github\&logoColor=white)                                                                                                                                                                                                                             |
 | **디자인 협업**   | ![Figma](https://img.shields.io/badge/-Figma-F24E1E?style=flat\&logo=figma\&logoColor=white) ![Notion](https://img.shields.io/badge/-Notion-000000?style=flat\&logo=notion\&logoColor=white)                                                                                                                                                                                                                       |
 
-
----
