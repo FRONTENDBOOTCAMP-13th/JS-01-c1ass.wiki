@@ -73,9 +73,9 @@
     - 브랜치명 예시: `feature/login`
 - **파일명**: 월요일 회의에서 결정
 
-# 링크
-[Figma](https://www.figma.com/design/0eOjUl0RQVHyLiZx2asam8/c1ass?node-id=23-2&p=f&t=6cZCXCmmfRAB5iLO-0)  
-[Deploy](https://c1ass.netlify.app/)
+# 🔗 링크
+[🔗Figma](https://www.figma.com/design/0eOjUl0RQVHyLiZx2asam8/c1ass?node-id=23-2&p=f&t=6cZCXCmmfRAB5iLO-0)  
+[🔗Deploy](https://c1ass.netlify.app/)
 
 
 
