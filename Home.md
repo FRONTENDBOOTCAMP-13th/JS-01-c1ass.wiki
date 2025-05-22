@@ -35,12 +35,13 @@
 | **디자인 협업**   | ![Figma](https://img.shields.io/badge/-Figma-F24E1E?style=flat\&logo=figma\&logoColor=white) ![Notion](https://img.shields.io/badge/-Notion-000000?style=flat\&logo=notion\&logoColor=white)                                                                                                                                                                                                                       |
 
 ## 🎲 프로젝트 기능
-- Mec: 전원 켜기, 메모장, 위젯 이동, 위젯 기능(시계, 캘린더, 날씨, 메모), 맥 패널(닫기, 최대/최소화, 드래그 등), 다크/라이트모드 전환, 배경 변경, 사용자 이름 변경
-- Doodi: 두더지 게임
-- Sockast: 양말 뽑기 게임
-- Card: 랜덤 카드 뽑기 게임
-- Arrow-dodge: 화살 피하기 게임
+- **Mec**: 전원 켜기, 메모장, 위젯 이동, 위젯 기능(시계, 캘린더, 날씨, 메모), 맥 패널(닫기, 최대/최소화, 드래그 등), 다크/라이트모드 전환, 배경 변경, 사용자 이름 변경
+- **Doodi**: 두더지 게임
+- **Sockast**: 양말 뽑기 게임
+- **Card**: 랜덤 카드 뽑기 게임
+- **Arrow-dodge**: 화살 피하기 게임
 
-![Group 140](https://github.com/user-attachments/assets/4f4e0d34-c774-4cf6-a8f2-c7c68411529b)
+![Group 140 (1)](https://github.com/user-attachments/assets/f8fd2d28-b955-450b-84f8-e7b41e4f860e)
+
 
 
