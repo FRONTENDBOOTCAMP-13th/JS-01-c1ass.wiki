@@ -15,8 +15,8 @@
 | [GitHub](https://github.com/seuchoi0531) | [GitHub](https://github.com/hayeonggim1) | [GitHub](https://github.com/namju1) | [GitHub](https://github.com/Kanghyeon00) |
 
 ### 팀 목표
-- 다양한 기능 구현해보기!
-- 아프지 말기..ㅠ
+- 다양한 기능 **시도**해보기! (모든 도전은 의미가 있다!)
+- 절대 절대 **아프지 말기..ㅠ**
 
 ### 역할 분담
 - 1. 역할 분담: 노션 정리 (최승균, 남주성) / 피그마 작업 (강석현, 김하영)
