@@ -77,6 +77,7 @@
 [🔗Figma](https://www.figma.com/design/0eOjUl0RQVHyLiZx2asam8/c1ass?node-id=23-2&p=f&t=6cZCXCmmfRAB5iLO-0)  
 [🔗Deploy](https://c1ass.netlify.app/)
 
+![image](https://github.com/user-attachments/assets/85676365-41a4-444e-8d61-f84ac588bbce)
 
 
 
