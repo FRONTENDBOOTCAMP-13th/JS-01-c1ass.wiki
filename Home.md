@@ -31,6 +31,9 @@
 - **Sockast**: 양말 뽑기 게임
 - **Card**: 랜덤 카드 뽑기 게임
 - **Arrow-dodge**: 화살 피하기 게임
+
+![Group 140 (1)](https://github.com/user-attachments/assets/83acb1ac-29aa-4557-bddf-678d6ee7ec3b)
+
   
 
 ## 💻 기술 스택 / 협업 툴
