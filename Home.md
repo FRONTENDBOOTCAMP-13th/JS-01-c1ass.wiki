@@ -10,7 +10,8 @@
 | 최승균                                      | 김하영                                      | 남주성                                 | 강석현                                      |
 | ---------------------------------------- | ---------------------------------------- | ----------------------------------- | ---------------------------------------- |
 | FE                                       | FE                                       | FE                                  | FE                                       |
-| [GitHub](https://github.com/seuchoi0531) | [GitHub](https://github.com/hayeonggim1) | [GitHub](https://github.com/namju1) | [GitHub](https://github.com/Kanghyeon00) |
+| [GitHub](https://github.com/seuchoi0531) | [GitHub](https://github.com/hayeonggim1) | [GitHub](https://github.com/namju1) | [GitHub](https://github.com/Kanghyeon00) |  
+  
 
 
 
