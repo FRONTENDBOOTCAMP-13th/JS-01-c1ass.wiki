@@ -35,7 +35,10 @@
 | **디자인 협업**   | ![Figma](https://img.shields.io/badge/-Figma-F24E1E?style=flat\&logo=figma\&logoColor=white) ![Notion](https://img.shields.io/badge/-Notion-000000?style=flat\&logo=notion\&logoColor=white)                                                                                                                                                                                                                       |
 
 
-** ✏️ 프로젝트 타임 테이블
+***
+
+
+## ✏️ 프로젝트 타임 테이블
 ![image](https://github.com/user-attachments/assets/888cee27-333c-40da-9750-391901594509)
 
 
