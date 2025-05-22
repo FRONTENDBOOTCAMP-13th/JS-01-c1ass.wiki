@@ -15,11 +15,11 @@
 | 맥 페이지 총괄                            | 두더지/양말 게임                    | 화살 피하기 게임                     | 랜덤 뽑기 게임                                       |
 | [GitHub](https://github.com/seuchoi0531) | [GitHub](https://github.com/hayeonggim1) | [GitHub](https://github.com/namju1) | [GitHub](https://github.com/Kanghyeon00) |
 
-### 팀 목표
+### 🌟 팀 목표
 - 다양한 기능 **시도**해보기! (모든 도전은 의미가 있다!)
 - 절대 절대 **아프지 말기..ㅠ**
 
-### 역할 분담
+### 🌟 역할 분담
 1. 역할 분담: 노션 정리 (최승균, 남주성) / 피그마 작업 (강석현, 김하영)
 2. 컴포넌트 역할분담: 메인 페이지, 캘린더 위젯, 시계 위젯, 날씨 위젯, 메모 위젯, 아이콘, 아이콘 바, 탑 바 등
 3. 페이지: Mec, Doodi, Sockast, Arrow-dodge, card
