@@ -1,8 +1,6 @@
 # Welcome to C1ASS's github ∗̥✩⁺˚
 ![image 1](https://github.com/user-attachments/assets/bf0ecd0d-87b8-4c9c-96c4-80d6d78d017b)
 
-[Figma](https://www.figma.com/design/0eOjUl0RQVHyLiZx2asam8/c1ass?node-id=23-2&p=f&t=6cZCXCmmfRAB5iLO-0)  
-[Deploy](https://c1ass.netlify.app/)
 ## ☝️ 프로젝트 주제
 처음 JS를 본격적으로 사용하는 프로젝트인 만큼, 다양한 기능을 구현해보고 싶었고,
 윈도우만 4명이지만 과감히 mac을 선택해서 mac 스타일 OS를 구현해보기로 결심했습니다.
@@ -75,7 +73,9 @@
     - 브랜치명 예시: `feature/login`
 - **파일명**: 월요일 회의에서 결정
 
-
+# 링크
+[Figma](https://www.figma.com/design/0eOjUl0RQVHyLiZx2asam8/c1ass?node-id=23-2&p=f&t=6cZCXCmmfRAB5iLO-0)  
+[Deploy](https://c1ass.netlify.app/)
 
 
 
