@@ -35,5 +35,22 @@
 | **디자인 협업**   | ![Figma](https://img.shields.io/badge/-Figma-F24E1E?style=flat\&logo=figma\&logoColor=white) ![Notion](https://img.shields.io/badge/-Notion-000000?style=flat\&logo=notion\&logoColor=white)                                                                                                                                                                                                                       |
 
 
+** 데일리 스크럼
+월 | 화 | 수 | 목 | 금 | 토 | 일
+-- | -- | -- | -- | -- | -- | --
+  |   |   | 1 | 2 | 3 | 4
+5 | 6 | 7 | 8 | 9 | 10 | 11
+12 | 13 | 14 | 15 | 16 | 17 | 18
+19 | 20 | 21 | 22 | 23 | 24 | 25
+26 | 27 | 28 | 29 | 30 | 31 |  
+
+
+
+
+
+
+
+
+
 
 
