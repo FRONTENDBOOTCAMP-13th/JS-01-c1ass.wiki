@@ -40,6 +40,7 @@
 - Sockast: 양말 뽑기 게임
 - Card: 랜덤 카드 뽑기 게임
 - Arrow-dodge: 화살 피하기 게임
-![c1ass](https://github.com/user-attachments/assets/a0482996-86d2-433e-8637-ff5b22a9cf34)
+
+![Group 140](https://github.com/user-attachments/assets/4f4e0d34-c774-4cf6-a8f2-c7c68411529b)
 
 
