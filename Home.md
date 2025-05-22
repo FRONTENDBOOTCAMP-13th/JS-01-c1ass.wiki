@@ -35,6 +35,7 @@
 ![Group 140 (1)](https://github.com/user-attachments/assets/83acb1ac-29aa-4557-bddf-678d6ee7ec3b)
 
 ## 🎲 프로젝트 구조
+`
 |-- dist
 |   |-- asserts
 |   |-- assets
