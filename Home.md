@@ -15,7 +15,7 @@
 | [GitHub](https://github.com/seuchoi0531) | [GitHub](https://github.com/hayeonggim1) | [GitHub](https://github.com/namju1) | [GitHub](https://github.com/Kanghyeon00) |
 
 ### 팀 목표
-- 다양한 기능 시도해보기!
+- 다양한 기능 구현해보기!
 - 아프지 말기..ㅠ
 
 ### 역할 분담
