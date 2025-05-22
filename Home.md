@@ -22,7 +22,7 @@
 ### 🌟 역할 분담
 1. 역할 분담: 노션 정리 (최승균, 남주성) / 피그마 작업 (강석현, 김하영)
 2. 컴포넌트 역할분담: 메인 페이지, 캘린더 위젯, 시계 위젯, 날씨 위젯, 메모 위젯, 아이콘, 아이콘 바, 탑 바 등
-3. 페이지: Mec, Doodi, Sockast, Arrow-dodge, card
+3. 페이지: Mec, Doodi, Sockast, Arrow-dodge, Card
   
 
 ## 💻 기술 스택 / 협업 툴
@@ -35,6 +35,10 @@
 | **디자인 협업**   | ![Figma](https://img.shields.io/badge/-Figma-F24E1E?style=flat\&logo=figma\&logoColor=white) ![Notion](https://img.shields.io/badge/-Notion-000000?style=flat\&logo=notion\&logoColor=white)                                                                                                                                                                                                                       |
 
 ## 🎲 프로젝트 기능
-
+- Mec: 전원 켜기, 메모장, 위젯 이동, 위젯 기능(시계, 캘린더, 날씨, 메모), 맥 패널(닫기, 최대/최소화, 드래그 등), 다크/라이트모드 전환, 배경 변경, 사용자 이름 변경
+- Doodi: 두더지 게임
+- Sockast: 양말 뽑기 게임
+- Card: 랜덤 카드 뽑기 게임
+- Arrow-dodge: 화살 피하기 게임
 
 
