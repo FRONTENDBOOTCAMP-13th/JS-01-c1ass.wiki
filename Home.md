@@ -25,48 +25,6 @@
 2. 컴포넌트 역할분담: 메인 페이지, 캘린더 위젯, 시계 위젯, 날씨 위젯, 메모 위젯, 아이콘, 아이콘 바, 탑 바 등
 3. 페이지: Mec, Doodi, Sockast, Arrow-dodge, Card
 
-## 🎲 프로젝트 기능
-- **Mec**: 전원 켜기, 메모장, 위젯 이동, 위젯 기능(시계, 캘린더, 날씨, 메모), 맥 패널(닫기, 최대/최소화, 드래그 등), 다크/라이트모드 전환, 배경 변경, 사용자 이름 변경
-- **Doodi**: 두더지 게임
-- **Sockast**: 양말 뽑기 게임
-- **Card**: 랜덤 카드 뽑기 게임
-- **Arrow-dodge**: 화살 피하기 게임
-
-![Group 140 (1)](https://github.com/user-attachments/assets/83acb1ac-29aa-4557-bddf-678d6ee7ec3b)
-
-## 📁 프로젝트 구조
-
-```plaintext
-.
-|-- dist
-|   |-- asserts
-|   |-- assets
-|   |-- fonts
-|   |-- index.html
-|   |-- src
-|   `-- vite.svg
-|-- eslint.config.js
-|-- index.html
-|-- package-lock.json
-|-- package.json
-|-- prettier.config.js
-|-- public
-|   |-- asserts
-|   |-- fonts
-|   `-- vite.svg
-|-- src
-|   |-- components
-|   |-- main.ts
-|   |-- pages
-|   |-- programID.ts
-|   |-- style.css
-|   |-- ts
-|   |-- typescript.svg
-|   `-- vite-env.d.ts
-|-- tsconfig.json
-`-- vite.config.js
-```
-  
 
 ## 💻 기술 스택 / 협업 툴
 
@@ -140,6 +98,48 @@
 ![image](https://github.com/user-attachments/assets/85676365-41a4-444e-8d61-f84ac588bbce)
 
 
+## 🎲 프로젝트 기능
+- **Mec**: 전원 켜기, 메모장, 위젯 이동, 위젯 기능(시계, 캘린더, 날씨, 메모), 맥 패널(닫기, 최대/최소화, 드래그 등), 다크/라이트모드 전환, 배경 변경, 사용자 이름 변경
+- **Doodi**: 두더지 게임
+- **Sockast**: 양말 뽑기 게임
+- **Card**: 랜덤 카드 뽑기 게임
+- **Arrow-dodge**: 화살 피하기 게임
+
+![Group 140 (1)](https://github.com/user-attachments/assets/83acb1ac-29aa-4557-bddf-678d6ee7ec3b)
+
+## 📁 프로젝트 구조
+
+```plaintext
+.
+|-- dist
+|   |-- asserts
+|   |-- assets
+|   |-- fonts
+|   |-- index.html
+|   |-- src
+|   `-- vite.svg
+|-- eslint.config.js
+|-- index.html
+|-- package-lock.json
+|-- package.json
+|-- prettier.config.js
+|-- public
+|   |-- asserts
+|   |-- fonts
+|   `-- vite.svg
+|-- src
+|   |-- components
+|   |-- main.ts
+|   |-- pages
+|   |-- programID.ts
+|   |-- style.css
+|   |-- ts
+|   |-- typescript.svg
+|   `-- vite-env.d.ts
+|-- tsconfig.json
+`-- vite.config.js
+```
+  
 
 
 
